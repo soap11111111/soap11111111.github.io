@@ -131,14 +131,7 @@ a {
    font-family: Sir Clive the Bold;
    src: url(https://soap11111111.github.io/filez/SIRCLIVETHEBOLD.woff);
 }
-				@font-face {
-   font-family: Fungal Grow;
-   src: url(https://soap11111111.github.io/filez/Fungal-Grow300Thickness500.woff);
-}
-				@font-face {
-   font-family: Bianzhidai Stitches;
-   src: url(https://soap11111111.github.io/filez/bianzhidai_noBG-Stitches.woff);
-}
+
 
 	body {
 	font-smooth: never;
