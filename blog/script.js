@@ -36,7 +36,7 @@ let postsArray = [
 [ "posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],
 [ "posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],
 [ "posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],*/
-[ "posts/2026-11-10-MZK-TOP-TEN-2K26.html", encodeURI( 'MZK TOP TEN 2K26' )  ] ];
+[ "posts/2026-12-25-MZK-TOP-TEN-2K26.html", encodeURI( 'MZK TOP TEN 2K26' )  ] ];
 
 //XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
