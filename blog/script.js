@@ -31,12 +31,12 @@ let authorLink = "";
   use a date it must still follow that format.*/
 
 let postsArray = [
-/*[ "posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],
-[ "posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],
-[ "posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],
-[ "posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],
-[ "posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],*/
-[ "posts/2026-12-25-MZK-TOP-TEN-2K26.html", encodeURI( 'MZK TOP TEN 2K26' )  ] ];
+/*[ "https://soap11111111.github.io/blog/posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],
+[ "https://soap11111111.github.io/blog/posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],
+[ "https://soap11111111.github.io/blog/posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],
+[ "https://soap11111111.github.io/blog/posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],
+[ "https://soap11111111.github.io/blog/posts/2020-11-10-placeholder.html", encodeURI( 'placeholder' ) ],*/
+[ "https://soap11111111.github.io/blog/posts/2026-12-25-MZK-TOP-TEN-2K26.html", encodeURI( 'MZK TOP TEN 2K26' )  ] ];
 
 //XXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
@@ -62,8 +62,8 @@ if ( url.includes("posts/") ) {
 }
 
 //Generate the Header HTML, a series of list items containing links.
-let headerHTML = '<ul> <li><a href="' + relativePath + '/index.html">index</a></li>' + 
-'<li><a href="' + relativePath + '/archive.html">archive</a></li></ul>';
+let headerHTML = '<ul> <li><a href="https://soap11111111.github.io/blog/index.html">index</a></li>' + 
+'<li><a href="https://soap11111111.github.io/blog/archive.html">archive</a></li></ul>';
 
 //Generate the Footer HTML, which uses the variables defined in the BASIC INFO section above to list info about the site.
 //Note: feel free to remove the references to Zonelets and Neocities! Just be careful not to delete any necessary HTML closing tags or other syntax.
@@ -139,9 +139,9 @@ function formatPostLink(i) {
     }
   }
   if (  postDateFormat.test ( postsArray[i][0].slice( 6,17 ) ) ) {
-    return '<li><a href="' + relativePath + '/'+ postsArray[i][0] +'">' + postsArray[i][0].slice(6,16) + " \u00BB " + postTitle_i + '</a></li>';
+    return '<li><a href="https://soap11111111.github.io/blog/'+ postsArray[i][0] +'">' + postsArray[i][0].slice(6,16) + " \u00BB " + postTitle_i + '</a></li>';
   } else {
-    return '<li><a href="' + relativePath + '/'+ postsArray[i][0] +'">' + postTitle_i + '</a></li>';
+    return '<li><a href="https://soap11111111.github.io/blog/'+ postsArray[i][0] +'">' + postTitle_i + '</a></li>';
   }
 }
 
@@ -162,7 +162,7 @@ for ( let i = 0; i < numberOfRecentPosts; i++ ) {
   then we'll add a link to the archive so readers can find the rest of
   your wonderful posts and be filled with knowledge.*/
 if ( postsArray.length > recentPostsCutoff ) {
-  recentPostListHTML += '<li class="moreposts"><a href=' + relativePath + '/archive.html>backlog</a></li></ul>';
+  recentPostListHTML += '<li class="moreposts"><a href="https://soap11111111.github.io/blog/archive.html>backlog</a></li></ul>';
 } else {
   recentPostListHTML += "</ul>";
 }
@@ -176,17 +176,17 @@ let prevlink = "";
  a "Next Post" link, right? And vice versa with the oldest 
  post! That's what the following code handles.*/
 if ( postsArray.length < 2 ) {
-  nextprevHTML = '<a href="' + relativePath + '/index.html">index</a>';
+  nextprevHTML = '<a href="https://soap11111111.github.io/blog/index.html">index</a>';
 } else if ( currentIndex === 0 ) {
   prevlink = postsArray[currentIndex + 1][0];
-  nextprevHTML = '<a href="' + relativePath + '/index.html">index</a> | <a href="'+ relativePath + '/' + prevlink +'">\21DD</a>';
+  nextprevHTML = '<a href="' + relativePath + '/index.html">index</a> | <a href="https://soap11111111.github.io/blog/' + prevlink +'">\21DD</a>';
 } else if ( currentIndex === postsArray.length - 1 ) {
   nextlink = postsArray[currentIndex - 1][0];
-  nextprevHTML = '<a href="' + relativePath + '/' + nextlink +'">\21DD</a> | <a href="' + relativePath + '/index.html">index</a>';
+  nextprevHTML = '<a href="' + relativePath + '/' + nextlink +'">\21DD</a> | <a href="https://soap11111111.github.io/blog/index.html">index</a>';
 } else if ( 0 < currentIndex && currentIndex < postsArray.length - 1 ) {
   nextlink = postsArray[currentIndex - 1][0];
   prevlink = postsArray[currentIndex + 1][0];
-  nextprevHTML = '<a href="' + relativePath + '/'+ nextlink +'">\21DC</a> | <a href="' + relativePath + '/index.html">index</a> | <a href="' + relativePath + '/'+ prevlink +'">\21DD</a>';
+  nextprevHTML = '<a href="' + relativePath + '/'+ nextlink +'">\21DC</a> | <a href="https://soap11111111.github.io/blog/index.html">index</a> | <a href="' + relativePath + '/'+ prevlink +'">\21DD</a>';
 }
 
 //-----------------------------
