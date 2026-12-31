@@ -109,7 +109,7 @@ if ( currentIndex > -1 ) {
   if (  postDateFormat.test ( postsArray[currentIndex][0].slice( 6,17 ) ) ) {
     let monthSlice = postsArray[currentIndex][0].slice( 11,13 );
     let month = "";
-    if ( monthSlice === "01") { month = "Jan";}
+    if ( monthSlice === "01") { month = "jan";}
     else if ( monthSlice === "02") { month = "feb";}
     else if ( monthSlice === "03") { month = "mar";}
     else if ( monthSlice === "04") { month = "apr";}
